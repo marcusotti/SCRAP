@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Solver logs written by main.py
+results/*/gurobi.log
+
+# Country borders, downloaded by plots.ipynb (not redistributable)
+data/NUTS_*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.xlsx

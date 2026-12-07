@@ -1,0 +1,40 @@
+{
+  "sensitivity_code": "S01",
+  "description": "Scrap availability -10% (run 1/10)",
+  "start_time": "2026-08-18T14:31:47.535539",
+  "end_time": "2026-08-18T15:25:26.847116",
+  "elapsed_seconds": 3219.311577,
+  "solver_settings": {
+    "mipgap": 0.02,
+    "Threads": 0,
+    "MIPFocus": 1,
+    "Presolve": 2
+  },
+  "sensitivity_parameters": {
+    "sweep_index": -0.1,
+    "hq_availability_multiplier": 0.9,
+    "lq_availability_multiplier": 0.93,
+    "export_limit_multiplier": 1.1,
+    "scrap_price_multiplier": 1.0,
+    "domestic_premium": 45.0,
+    "quality": "Base",
+    "max_lq_in_hq": 0.1,
+    "max_scrap_hq": 0.5,
+    "hq_share_shift": 0.0,
+    "ore_price_multiplier": 1.0,
+    "pig_iron_price_multiplier": 1.0,
+    "energy": "Base",
+    "hydrogen_price_multiplier": 1.0,
+    "electricity_price_multiplier": 1.0,
+    "natural_gas_price_multiplier": 1.0,
+    "coal_price_multiplier": 1.0,
+    "biomethane_price_multiplier": 1.0
+  },
+  "solver_status": "ok",
+  "termination_condition": "optimal",
+  "status": "FEASIBLE",
+  "objective_value": 690770.5090350923,
+  "total_capex_bn": 130.02,
+  "total_opex_bn": 1907.69,
+  "total_emissions_mt": 1941.29
+}

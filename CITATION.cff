@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this model or its data, please cite the paper below."
+title: "SCRAP - Steel Cost-optimal Recycling And Production pathways"
+authors:
+  - family-names: Otti
+    given-names: Marcus
+    affiliation: TU Wien
+  - family-names: Zwickl-Bernhard
+    given-names: Sebastian
+    affiliation: TU Wien
+license: MIT
+repository-code: "https://github.com/marcusotti/SCRAP"
+preferred-citation:
+  type: article
+  title: "Modeling the Impact of Scrap Availability on Low-Emission Steel Production in Europe"
+  authors:
+    - family-names: Otti
+      given-names: Marcus
+    - family-names: Zwickl-Bernhard
+      given-names: Sebastian
+  journal: "Resources, Conservation and Recycling"
+  year: 2026

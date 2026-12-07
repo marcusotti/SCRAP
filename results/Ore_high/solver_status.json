@@ -1,0 +1,40 @@
+{
+  "sensitivity_code": "Ore_high",
+  "description": "Iron ore + pig iron +20% (ore 120, pig iron 600 EUR/t)",
+  "start_time": "2026-08-21T22:03:40.229569",
+  "end_time": "2026-08-21T23:11:23.376709",
+  "elapsed_seconds": 4063.14714,
+  "solver_settings": {
+    "mipgap": 0.02,
+    "Threads": 0,
+    "MIPFocus": 1,
+    "Presolve": 2
+  },
+  "sensitivity_parameters": {
+    "sweep_index": 0.0,
+    "hq_availability_multiplier": 1.0,
+    "lq_availability_multiplier": 1.0,
+    "export_limit_multiplier": 1.0,
+    "scrap_price_multiplier": 1.0,
+    "domestic_premium": 50.0,
+    "quality": "Base",
+    "max_lq_in_hq": 0.1,
+    "max_scrap_hq": 0.5,
+    "hq_share_shift": 0.0,
+    "ore_price_multiplier": 1.2,
+    "pig_iron_price_multiplier": 1.2,
+    "energy": "Base",
+    "hydrogen_price_multiplier": 1.0,
+    "electricity_price_multiplier": 1.0,
+    "natural_gas_price_multiplier": 1.0,
+    "coal_price_multiplier": 1.0,
+    "biomethane_price_multiplier": 1.0
+  },
+  "solver_status": "ok",
+  "termination_condition": "optimal",
+  "status": "FEASIBLE",
+  "objective_value": 716091.1446221214,
+  "total_capex_bn": 121.5,
+  "total_opex_bn": 1993.34,
+  "total_emissions_mt": 1947.16
+}
