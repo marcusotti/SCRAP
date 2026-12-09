@@ -12,7 +12,6 @@ The published runs took 0.5-2 h each on a workstation (Window_1yr: 6 h), about
 plots.ipynb works without solving anything.
 """
 
-
 import argparse
 import os
 import sys
