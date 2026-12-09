@@ -4,7 +4,7 @@
 
 Model, input data and results for
 
-> Otti, M. and Zwickl-Bernhard, S. (2026). *Modeling the Impact of Scrap Availability on Low-Emission Steel Production in Europe*. Resources, Conservation & Recycling.
+> Otti, M. and Zwickl-Bernhard, S. (2027). *Modeling the Impact of Scrap Availability on Low-Emission Steel Production in Europe*. Resources, Conservation & Recycling 239, 109252. https://doi.org/10.1016/j.resconrec.2026.109252
 
 SCRAP is a mixed-integer linear optimization model of the EU crude steel fleet. For 123 production units in 18 countries it decides, from 2025 to 2050, which furnace each unit runs (BF-BOF, NG-DRI, H2-DRI or EAF), when it is relined or converted, and how much scrap, iron ore and pig iron it charges. The objective is the net present value of total system cost. Domestic scrap availability is exogenous and split into a high-quality (HQ) and a low-quality (LQ) grade. The scrap rate of every unit is a decision variable, limited by the scrap supply and by the quality its products require. The complete formulation is given in Appendix A of the paper.
 

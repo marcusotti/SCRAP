@@ -19,4 +19,7 @@ preferred-citation:
     - family-names: Zwickl-Bernhard
       given-names: Sebastian
   journal: "Resources, Conservation and Recycling"
-  year: 2026
+  volume: 239
+  start: 109252
+  year: 2027
+  doi: "10.1016/j.resconrec.2026.109252"
